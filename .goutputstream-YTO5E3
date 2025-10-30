@@ -1,0 +1,44 @@
+<html>
+<head>
+<title>Скачать обои на компьютер</title>
+</head>
+<body>
+<h1 align="center"> <a href="index.htm"><img src="back.png" width="40" height="40" align="left"> </img> </a> <font face="arial" size="10">Обои frutiger aero</font></h1>
+<style>
+body {
+    background: url('images.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+  	}
+
+figcaption 
+   .left {
+    float: left; /* Выравнивание по левому краю */
+    margin: 0 1em 1em 4em; /* Отступ справа и снизу */
+   }
+   .right{
+    float: right; /* Выравнивание по правому краю */
+    margin: 0 4em 1em 1em; /* Отступ снизу и слева */
+   }
+ .aligncenter {
+    text-align: center;
+  }
+</style>
+
+<figure class="right">
+<img src="frut2.jpg" width="800" height="450"> </img>
+</figure>
+
+<figure class="left">
+<img src="frut1.png" width="800" height="450"> </img>
+</figure>
+
+<figure class="right">
+<img src="frut3.jpg" width="400" height="600"> </img>
+</figure>
+
+
+<figure class="left">
+<img src="frut4.jpg" width="400" height="600"> </img>
+</figure>
+
